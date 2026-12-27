@@ -13,7 +13,7 @@ After deploying in heroku, heroku will automatically execute `npm start` command
 
 This is like we deploy a azure function in heroku, we can get a free azure function by this way.
 
-## `2022-12-30` To `2026-12-25` FetchBingDailyImage repo traffic data
+## `2022-12-30` To `2026-12-26` FetchBingDailyImage repo traffic data
 
 Total views data: `{ count: 2161, uniques: 620 }`
 
@@ -21,7 +21,7 @@ Total clones data: `{ count: 3995, uniques: 2721 }`
 
 ## Latest fetch images time
 
-Latest fetch images time: `2026-12-26 14:39:00`
+Latest fetch images time: `2026-12-27 15:01:02`
 
 ## To everyone
 
